@@ -4,7 +4,9 @@ Trumpet and trombone mute presets that are made using the match eq function in Z
 
 ## The Aim  
 Sample libraries and plugins for brass instruments has to have each mute sample recorded separately per mute. Which results in considerably more disk space.  
+
 The mute examples in sample libraries are limited in variety. Most only contain a straight and harmon mute.  
+
 The mute sounds in said libraries can't be automated or manipulated for in-between sounds.
 
 ## Sound Demos
