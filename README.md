@@ -24,7 +24,7 @@ The mute sounds in said libraries can't be automated or manipulated for in-betwe
 2. Launch your DAW. Then open an instance of ZL Eq 2 and open the presets tab. From there click the folder icon to open the presets folder of ZL Eq 2.  
 3. Unzip the folder that you've downloaded from this repository to the presets folder that you've located on step 2. As a result there should be "Mutes A", "Mutes B" and your "User" folder.  
 4. Relaunch an instance of ZL Eq 2 if needed to update the presets.
-5. Put Zl Eq 2 after your sample library of choice. 
+5. Put ZL Eq 2 after your sample library of choice. 
 6. In order to use the plunger presets as intended, map the "scale" paramater on ZL Eq 2 to your midi controller or your automation. Value range of 0% to 150% works the best!
 
 
