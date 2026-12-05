@@ -6,7 +6,7 @@ Sample libraries and plugins for brass instruments has to have each mute sample 
 The mute examples are limited in variety. Most only contain a straight and harmon mute.  
 The mute sound can't be automated or manipulated for in-between sounds.
 
-How to use  
+How to use 
 1. Press the Green "Code" button on github and then choose "Download ZIP"  
 2. Launch your DAW. Then open an instance of ZL Eq 2 and open the presets tab. From there click the folder icon to open the presets folder of ZL Eq 2.  
 3. Unzip the folder that you've downloaded from this repository to the presets folder that you've located on step 2. As a result there should be "Mutes A", "Mutes B" and your "User" folder.  
