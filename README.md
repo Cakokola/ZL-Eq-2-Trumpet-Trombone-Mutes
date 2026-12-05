@@ -33,7 +33,6 @@ The mute sounds in said libraries can't be automated or manipulated for in-betwe
 ## Presets explained  
 The "Mutes A" folder contains the presets that were hand picked for better sound and should be suitable for most instrument libraries. These work well both for trumpets and trombones.  
 
-
 The "Mutes B" folder contains presets that may need a bit of tweaking. If you are not looking for something specific, the A bank should be sufficient for trumpet. These are perfectly suited for trombones but usage with trumpets vary in performance.  
 
 The Parallel processing function on the eq may sometimes bear better results for what you are after. For some of the presets it's been already chosen.  
