@@ -9,10 +9,10 @@ The mute sounds in said libraries can't be automated or manipulated for in-betwe
 
 ## Sound Demos
 
-* 🎧 **[Listen: Straight, Harmon & Clear Tone Mutes](https://github.com/user-attachments/assets/bded6a3b-f38b-44b6-aa49-33f92a4bc1c4)**
+*  **[Listen: Straight, Harmon & Clear Tone Mutes](https://github.com/user-attachments/assets/bded6a3b-f38b-44b6-aa49-33f92a4bc1c4)**
   * *0:00 No Mute · 0:05.5 Straight (Geio) · 0:13 Harmon (Solo) · 0:19.5 Harmon (MIDI) · 0:27.5 Harmon (Wiki) · 0:35 Harmon (Low-end) · 0:51 Harmon (Trombone) · 1:00.5 Clear Tone*
 
-* 🎧 **[Listen: Bucket, Cup & Plunger Mutes](https://github.com/user-attachments/assets/af305eac-d0d0-4803-a7d5-9d7e3391fa15)**
+*  **[Listen: Bucket, Cup & Plunger Mutes](https://github.com/user-attachments/assets/af305eac-d0d0-4803-a7d5-9d7e3391fa15)**
   * *0:00 No Mute · 0:05.5 Bucket (Fibre) · 0:19.3 Bucket (Trombone) · 0:29 Cup (Fibre) · 0:37 Cup (Geio) · 0:48 Cup (Metal) · 0:57 Cup (Trombone) · 1:06 Plunger (Ensemble) · 1:13.5 Plunger (Metal) · 1:22.5 Plunger (Standard)*
 
 ## How to use 
