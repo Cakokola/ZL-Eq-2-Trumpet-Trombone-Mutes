@@ -32,15 +32,21 @@ The mute sounds in said libraries can't be automated or manipulated for in-betwe
 
 ## Presets explained  
 The "Mutes A" folder contains the presets that were hand picked for better sound and should be suitable for most instrument libraries. These work well both for trumpets and trombones.  
+
 The "Mutes B" folder contains presets that may need a bit of tweaking. If you are not looking for something specific, the A bank should be sufficient for trumpet. These are perfectly suited for trombones but usage with trumpets vary in performance.  
+
 The Parallel processing function on the eq may sometimes bear better results for what you are after. For some of the presets it's been already chosen.  
+
 If harmon's and straight mutes are too piercing to the ear, enable the dynamic function on the offending frequency band or add a low pass filter. This has been already adjusted on presets that need it.
 
 ## How it's been made  
 Trumpet and Trombone mute comparison videos on youtube and the mute examples on Wikimedia was streamed via pipewire to Reaper. In the examples that lacked a muteless example, a muted example was sent to a channel containing Reatune that had "Send MIDI events" checked. So at least the timing of the performance was the same. The MIDI triggered MTG Trumpet.  
 ZL Eq 2's match eq function was used mostly with the 30db of variance.  
+
 The examples that were too quiet resulted in excessive treble so they were left out of the project. Notably the stem in harmon and stem halfway in harmon.  
+
 All the presets have been played through with MTG Trumpet and Sine Player's Rotary Trombone Solo in spot mic position. I would highly advise you to try these with a sample library that doesn't have too much reverb. Although you could try for fun.  
+
 A NAM version may be made in the future that doesn't need ZL Eq 2. But I would have to source my own recordings for that to happen.
 
 
