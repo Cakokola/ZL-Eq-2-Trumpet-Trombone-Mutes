@@ -45,7 +45,7 @@ ZL Eq 2's match eq function was used mostly with the 30db of variance.
 
 The examples that were too quiet resulted in excessive treble so they were left out of the project. Notably the stem in harmon and stem halfway in harmon.  
 
-All the presets have been played through with MTG Trumpet and Sine Player's Rotary Trombone Solo in spot mic position. I would highly advise you to try these with a sample library that doesn't have too much reverb. Although you could try for fun.  
+All the presets have been played through with MTG Trumpet and Sine Player's Rotary Trombone Solo in spot mic position. I would highly advise you to try these with a sample library that doesn't have too much baked-in reverb. Although you could try for fun.  
 
 A NAM version may be made in the future that doesn't need ZL Eq 2. But I would have to source my own recordings for that to happen.
 
