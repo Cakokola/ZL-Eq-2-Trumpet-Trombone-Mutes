@@ -53,7 +53,7 @@ A NAM version may be made in the future that doesn't need ZL Eq 2. But I would h
 ## License  
 This project is licensed under the AGPL-3.0 License — see the "LICENSE" file for details.  
 You are completely free to use these presets in your personal or commercial music productions.  
-No audio from the original sources is redistributed in this project.  
+No audio from the original matched sources is redistributed in this project.  
 
 
 ## Sources  
